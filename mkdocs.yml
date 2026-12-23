@@ -119,6 +119,7 @@ nav:
       - 叉积与凸包: algorithms/geometry/convex-hull.md
   - 往期比赛:
     - previous_contests/index.md
+    - 2026 中山大学程序设计校赛预选赛: previous_contests/SYSUCPC_2026_PRE.md
     - 2025 中山大学程序设计校赛: previous_contests/SYSUCPC_2025_Final.md
     - 2025 中山大学程序设计校赛网络赛: previous_contests/SYSUCPC_2025_Online.md
     - 2024 中山大学程序设计校赛: previous_contests/SYSUCPC_2024_Final.md

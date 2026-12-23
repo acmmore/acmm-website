@@ -3,7 +3,7 @@ hide:
   - toc
 ---
 
-# SYSUCPC Final 2025
+# SYSUCPC Online 2025
 
 <div class="contest-pdf-layout" style="display: flex; gap: 8px; align-items: flex-start;">
   <iframe
